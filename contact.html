@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARKS Micro Electronics</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- Top Bar - Removed -->
+
+  <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="header-content">
+          <a href="index.html" class="logo">
+            <img loading="lazy" src="logo.png" alt="Arks Aerospace" class="logo-image">
+            <div class="logo-text">ARKS Micro Electronics <span>India Pvt. Ltd.</span></div>
+          </a>
+  
+          <nav class="nav-menu">
+            <ul>
+              <li><a href="about.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="careers.html">Careers</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+  
+          <div class="mobile-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </header>
+  
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+      <button class="mobile-menu-close">&times;</button>
+    
+      <ul>
+        <li><a href="about.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>Reach out to discuss your project requirements</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <span>Contact Us</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Careers Information -->
+  <section class="career-info-bar">
+    <div class="container">
+  
+      <p class="career-info-text">
+        For enquiries related to full-time positions or internships,
+        please visit our
+        <a href="careers.html">Careers page</a>.
+      </p>
+  
+    </div>
+  </section>
+
+  <!-- Contact Info & Form -->
+  <section class="contact-section section-padding">
+    <div class="container">
+      <div class="contact-grid">
+        <div>
+          <div class="contact-info-cards">
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fas fa-building"></i></div>
+              <div>
+                <h4>Registered Office</h4>
+                <p>Plot No. 05, Padmananyani Nilayam,<br>Sapthagirinagar, Chinamushidiwada,<br>Visakhapatnam - 530051, India</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fas fa-phone-alt"></i></div>
+              <div>
+                <h4>Phone Numbers</h4>
+                <p>+91 8688228901<br>+91 8688639784<br>+91 9985197555</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h4>Email Addresses</h4>
+                <p>info@arksindia.com</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <h4>Business Hours</h4>
+                <p>Monday - Saturday: 9:00 AM - 6:00 PM<br>Sunday: Closed</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-section">
+          <h3>Tell Us About Your Requirement</h3>
+        
+          <form class="contact-form" id="contact-form">
+        
+            <!-- Name + Email -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+        
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+            </div>
+        
+            <!-- Phone + Company -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone">
+              </div>
+        
+              <div class="form-group">
+                <label for="company">Organization / Company</label>
+                <input type="text" id="company" name="company">
+              </div>
+            </div>
+        
+            <!-- Project Type (text input) -->
+            <div class="form-group">
+              <label for="subject">Project Type *</label>
+              <input 
+                type="text" 
+                id="subject" 
+                name="subject" 
+                required 
+                placeholder="e.g., Embedded system, firmware, GUI application">
+            </div>
+        
+            <!-- Service Required (dropdown) -->
+            <div class="form-group">
+              <label for="type">Service Required</label>
+              <select id="type" name="type">
+                <option value="">Select</option>
+                <option value="embedded">Embedded Systems</option>
+                <option value="firmware">Firmware Development</option>
+                <option value="gui">GUI Application</option>
+                <option value="integration">System Integration</option>
+                <option value="testing">Testing</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+        
+            <!-- Message -->
+            <div class="form-group">
+              <label for="message">Project Details *</label>
+              <textarea 
+                id="message" 
+                name="message" 
+                rows="6" 
+                required 
+                placeholder="Briefly describe your requirement or project..."></textarea>
+            </div>
+        
+            <!-- Submit -->
+            <button type="submit" class="btn btn-primary" id="submit-btn">
+              Send Message
+            </button>
+            
+            <div id="form-message" style="
+              margin-top: 20px;
+              padding: 15px;
+              border-radius: 8px;
+              display: none;
+              font-size: 15px;
+              line-height: 1.6;
+            ">
+            </div>
+        
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="about-section section-padding" style="padding-top: 0;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Find Us</span>
+        <h2 class="section-title">Our Location</h2>
+      </div>
+      <div style="
+        margin-top: 30px;
+        border-radius: var(--border-radius);
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      ">
+      
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3798.7415429853822!2d83.2106338!3d17.803839999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3969b1dfffbd53%3A0xda61bc31a67095e2!2sARKS%20MicroElectronics%20India%20Pvt.%20Ltd!5e0!3m2!1sen!2sin!4v1778050944779!5m2!1sen!2sin"
+          width="100%"
+          height="400"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-about">
+            <a href="index.html" class="logo">
+          <div class="logo-text">Arks <span>Micro Electronics</span></div>
+            </a>
+            <p>Requirement-based embedded systems and software development focused on reliable and practical solutions.</p>
+            <div class="footer-social">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="careers.html">Careers</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Products</h4>
+            <ul class="footer-links">
+              <li><a href="products.html">Actuation Systems</a></li>
+              <li><a href="products.html">Control Systems</a></li>
+              <li><a href="products.html">Sonar Systems</a></li>
+              <li><a href="products.html">Power Supply</a></li>
+              <li><a href="products.html">Test Equipment</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Contact Info</h4>
+            <ul class="footer-contact">
+              <li>
+                <div class="footer-contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <span>Plot No. 05, Padmananyani Nilayam, Sapthagirinagar,<br>Chinamushidiwada, Visakhapatnam - 530051</span>
+              </li>
+              <li>
+                <div class="footer-contact-icon"><i class="fas fa-phone"></i></div>
+                <span>+91 8688228901</span>
+              </li>
+              <li>
+                <div class="footer-contact-icon"><i class="fas fa-envelope"></i></div>
+                <span>info@arksindia.com</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-content">
+          <p>&copy; 2026 ARKS Micro Electronics India Pvt. Ltd. All Rights Reserved.</p>
+          <div class="footer-bottom-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Sitemap</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  
+  <script>
+    emailjs.init("lsnnkHq4bwEtTw6dN");
+  </script>
+  
+  <script src="script.js"></script>
+</body>
+</html>
